@@ -1,0 +1,10 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "tasks": {
+    "build": {
+    }
+  },
+  "remoteCache": {
+    "apiUrl": "http://127.0.0.1:9999"
+  }
+}
